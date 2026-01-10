@@ -1,3 +1,19 @@
+As part of my bachelor's thesis, I developed a web-based application that acts as a wrapper around OpenAI language models. The chatbot deliberately responds incorrectly to the first question about the underlying task. At the same time, by adjusting the seed and temperature, it was possible to achieve a response behavior that was as consistent as possible as a basis for reliable evaluation. The application systematically logs conversation histories, enabling the analysis of conversation interruptions and different repair strategies. 
+
+Tech-Stack:
+- Next.js
+- Vercel
+- Nano-DB
+- OpenAI Modell 4.1 (only non-reasoning models allow adjustment of model parameters.)
+
+The focus was on:
+- Developing reliable (incorrect) responses from the chatbot
+- Designing a modular system architecture
+- Implementing a scalable web application
+- Structured conversation logging for later evaluation
+- Practical application of modern web and cloud technologies
+
+--------------------------------------------
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
